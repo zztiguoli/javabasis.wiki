@@ -1,2 +1,2 @@
-Welcome to the javabasis wiki!
-#java基础语法
+
+## java基础语法
